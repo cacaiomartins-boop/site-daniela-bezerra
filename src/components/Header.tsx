@@ -56,7 +56,7 @@ export default function Header() {
             <a
               key={n.href}
               href={n.href}
-              className="link-line text-[0.8125rem] uppercase tracking-[0.16em] text-ink-soft hover:text-ink"
+              className="link-line t-label uppercase tracking-[0.16em] text-ink-soft hover:text-ink"
             >
               {n.label}
             </a>
@@ -66,7 +66,7 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <span className="hidden sm:inline-flex">
             <a href={waLink()} className="btn !py-2.5 !px-5">
-              Agendar conversa
+              Marcar consulta
             </a>
           </span>
           <button
@@ -107,7 +107,7 @@ export default function Header() {
             ))}
           </nav>
           <a href={waLink()} onClick={() => setOpen(false)} className="btn mt-8 w-full">
-            Agendar conversa
+            Marcar primeira consulta
           </a>
         </div>
       )}

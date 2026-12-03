@@ -8,7 +8,7 @@ export const clinic = {
   // Número com DDI e DDD, só dígitos. Ex.: "5521999999999". PENDENTE: confirmar com a Daniela.
   whatsapp: "",
   whatsappMessage:
-    "Olá, Daniela! Vim pelo seu site e gostaria de agendar uma conversa.",
+    "Olá, Daniela! Vim pelo seu site e gostaria de marcar uma primeira consulta.",
   crp: "CRP 05/74758", // fonte: página de docentes da Casa Plural. Confirmar com ela.
   instagramHandle: "@psicanalistadanielabezerra",
   instagram: "https://www.instagram.com/psicanalistadanielabezerra/",
@@ -93,22 +93,21 @@ export const themes = [
 export const about = {
   paragraphs: [
     "Sou psicanalista e psicóloga, doutora em Psicanálise pela UERJ, com pós-doutorado pelo Instituto de Psicologia da USP e estágio na Université Sorbonne Paris Nord. Sigo a orientação da psicanálise lacaniana e sou membro do Laço Analítico Escola de Psicanálise, onde me formo desde 2001.",
-    "Minha formação se fez também fora do consultório. Por mais de vinte anos trabalhei na saúde mental pública (SUS), em hospital geral, em internação psiquiátrica e em CAPS, escutando pessoas em sofrimento grave, em psicose e em uso de drogas. Essa experiência marca a minha clínica: uma escuta que não se assusta com o que é difícil de ouvir.",
-    "Hoje, em Niterói, divido o consultório com a docência na graduação em Psicologia e com a pesquisa e a escrita: sou autora de dois livros e de artigos sobre clínica psicanalítica, saúde mental e drogas.",
+    "Minha formação se fez também fora do consultório. Por mais de 22 anos trabalhei na saúde mental pública (SUS), em hospital geral, em internação psiquiátrica e em CAPS, escutando pessoas em sofrimento grave, em psicose e em uso de drogas. Essa experiência marca a minha clínica: uma escuta que não se assusta com o que é difícil de ouvir.",
+    "Hoje divido o consultório, em Niterói e online, com a docência em cursos de pós-graduação e com a pesquisa e a escrita: sou autora de dois livros e de artigos sobre clínica psicanalítica, saúde mental e drogas.",
   ],
   facts: [
     { big: "2001", small: "início da formação psicanalítica no Laço Analítico" },
-    { big: "+20", small: "anos na saúde mental pública (SUS)" },
+    { big: "+22", small: "anos na saúde mental pública (SUS)" },
     { big: "2", small: "livros publicados" },
     { big: "USP", small: "pós-doutorado, com estágio na Sorbonne Paris Nord" },
   ],
 };
 
 export const timeline = [
-  { year: "1997", text: "Graduação em Psicologia, UNESP (Assis)." },
   {
-    year: "1998",
-    text: "Especialização em Psicologia Hospitalar, Hospital das Clínicas da Faculdade de Medicina da USP.",
+    year: "1997 – 98",
+    text: "Graduação em Psicologia (UNESP) e especialização em Psicologia Hospitalar no Hospital das Clínicas da USP.",
   },
   {
     year: "2001",
@@ -116,7 +115,7 @@ export const timeline = [
   },
   {
     year: "2001 – 2023",
-    text: "Saúde mental pública em Mato Grosso: hospital geral, CAPS e internação psiquiátrica; responsável técnica de unidades e da política estadual sobre álcool e outras drogas.",
+    text: "Saúde mental pública em Mato Grosso: hospital geral, CAPS e internação psiquiátrica; responsável pela política estadual sobre álcool e outras drogas.",
   },
   { year: "2008", text: "Mestrado em Psicanálise, UERJ." },
   {
@@ -130,15 +129,15 @@ export const timeline = [
   },
   {
     year: "2023",
-    text: "Pós-doutorado no Instituto de Psicologia da USP, com estágio na Université Sorbonne Paris Nord. Passa a atender em Niterói e a lecionar na graduação em Psicologia das Faculdades Integradas Maria Thereza.",
+    text: "Pós-doutorado na USP, com estágio na Sorbonne Paris Nord. Passa a atender em Niterói.",
   },
 ];
 
 export const teaching = [
-  "Graduação em Psicologia — Faculdades Integradas Maria Thereza (Niterói)",
-  "Pós-graduação em Psicanálise: teoria e práxis — Universidade de Vassouras",
-  "Pós-graduação em Psicanálise e Saúde Mental — UNIC (Cuiabá)",
-  "Especialização em Saúde Mental e Atenção Psicossocial — Escola de Saúde Pública de Mato Grosso",
+  "Instituto ESPE (online): Toxicomanias em Freud",
+  "Centro Mineiro de Humanidades (online): Saúde Mental, Álcool e Outras Drogas",
+  "UNIC: Especialização em Psicanálise e Saúde Mental",
+  "Universidade de Vassouras: Psicanálise, teoria e práxis",
 ];
 
 export const books = [
@@ -172,20 +171,10 @@ export const articles = [
     venue: "Estudos Contemporâneos da Subjetividade (coautoria)",
   },
   {
-    year: "2016",
-    title: "Política brasileira sobre drogas: segregação e clínica em Mato Grosso",
-    venue: "Estudos Contemporâneos da Subjetividade (coautoria)",
-  },
-  {
     year: "2009",
     title:
       "A transferência como articuladora entre a clínica e a política nos serviços de atenção psicossocial",
     venue: "Revista Latinoamericana de Psicopatologia Fundamental (coautoria)",
-  },
-  {
-    year: "2003",
-    title: "O desejo e a fragilidade do corpo",
-    venue: "Psicologia Hospitalar",
   },
 ];
 
@@ -194,14 +183,21 @@ export const course = {
   title: "Clínica das Compulsões: escuta e intervenção psicanalítica",
 };
 
+export const interview = {
+  label: "Entrevista",
+  title: "Mortes por sufocamento: uma realidade constante",
+  meta: "Canal Inconsciente Coletivo, 2022",
+  url: "https://youtu.be/EY7xdFWncaI",
+};
+
 export const steps = [
   {
-    title: "Uma primeira conversa",
-    text: "Você escreve pelo WhatsApp e combinamos um horário para o primeiro encontro.",
+    title: "A primeira consulta",
+    text: "Você escreve pelo WhatsApp e marcamos a primeira consulta, presencial ou online.",
   },
   {
-    title: "Os primeiros encontros",
-    text: "Servem para você falar do que o traz e para verificarmos juntos se a análise é o caminho.",
+    title: "Entrevistas preliminares",
+    text: "Os primeiros encontros servem para você falar do que o traz e para verificarmos juntos se a análise é o caminho.",
   },
   {
     title: "O trabalho",
@@ -211,8 +207,8 @@ export const steps = [
 
 export const faq = [
   {
-    q: "Como é o primeiro encontro?",
-    a: "É uma conversa. Você conta o que o traz, no seu tempo, e eu escuto. Ao final, vemos juntos se faz sentido começar uma análise e como seria o trabalho.",
+    q: "Como é a primeira consulta?",
+    a: "Você conta o que o traz, no seu tempo, e eu escuto. Ao final, vemos juntos se faz sentido começar uma análise e como seria o trabalho. Esses primeiros encontros são as entrevistas preliminares.",
   },
   {
     q: "Quanto tempo dura uma análise e com que frequência são as sessões?",
@@ -224,14 +220,14 @@ export const faq = [
   },
   {
     q: "Você atende convênios? E os valores?",
-    a: "O atendimento é particular, sem convênios. Os valores e as condições são combinados diretamente na primeira conversa.",
+    a: "O atendimento é particular, sem convênios. Os valores e as condições são combinados diretamente na primeira consulta.",
   },
   {
-    q: "O atendimento é presencial ou online? Atende crianças?",
-    a: "No consultório, atendo adultos, de forma presencial, no Icaraí. Em situações específicas, é possível combinar sessões online: basta conversarmos.",
+    q: "O atendimento é presencial ou online?",
+    a: "Atendo adultos presencialmente, no consultório em Icaraí, e também online, para pessoas de qualquer lugar.",
   },
   {
     q: "E se eu estiver em crise?",
-    a: "O consultório não é um serviço de urgência. Em situação de risco, procure o pronto-atendimento mais próximo ou ligue para o SAMU (192). O CVV (188) atende 24 horas, de graça.",
+    a: "O consultório não é um serviço de urgência, mas você pode tentar contato comigo: vou pensar com você o melhor modo de acolher o que está acontecendo. Se for alguém que está com você, essa pessoa também pode me escrever pelo WhatsApp, e eu oriento a condução desse momento difícil. Em risco imediato, procure o pronto-atendimento mais próximo ou ligue para o SAMU (192); o CVV (188) atende 24 horas.",
   },
 ];

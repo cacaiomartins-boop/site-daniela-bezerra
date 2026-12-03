@@ -3,6 +3,7 @@ import Intro from "./components/Intro";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Footer from "./components/Footer";
+import { startFit } from "./fit";
 import { About, Contact, Faq, Office, Psicanalise, Publications, Themes, Trajectory } from "./components/Sections";
 
 export default function App() {
@@ -23,6 +24,8 @@ export default function App() {
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, []);
+
+  useEffect(() => startFit(), []);
 
   return (
     <>

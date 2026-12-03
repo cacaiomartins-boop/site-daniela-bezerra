@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #f7f1e6;
-  --color-paper-2: #efe5d3;
-  --color-ink: #222634;
-  --color-ink-soft: #4b5060;
-  --color-navy: #243050;
-  --color-navy-deep: #1a2340;
-  --color-ochre: #9d4f1f;
-  --color-ochre-soft: #c98556;
-  --color-line: #d9cdb8;
+  --color-paper: #fff4ed;
+  --color-paper-2: #fbe5d7;
+  --color-ink: #3a2a2d;
+  --color-ink-soft: #68545a;
+  --color-navy: #7a4f52;
+  --color-navy-deep: #5e3a3d;
+  --color-ochre: #8f4f55;
+  --color-ochre-soft: #e8b8b1;
+  --color-line: #ecd0c4;
   --font-serif: "EB Garamond", Georgia, "Times New Roman", serif;
   --font-sans: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -30,7 +30,7 @@ body {
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-weight: 300;
-  font-size: 1.125rem;
+  font-size: max(1.125rem, 17.5px);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -48,7 +48,7 @@ body {
 @layer components {
   .wrap {
     width: 100%;
-    max-width: 1180px;
+    max-width: max(74rem, 1184px);
     margin-inline: auto;
     padding-inline: clamp(1.25rem, 4vw, 2.5rem);
   }
@@ -58,11 +58,50 @@ body {
     position: relative;
   }
 
+  /* Seção que cabe numa tela (desktop). No celular rola normalmente. */
+  .fit-section {
+    position: relative;
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+  .fit-section.is-hero {
+    padding-top: 6.5rem;
+    padding-bottom: 4rem;
+  }
+  @media (min-width: 1024px) and (min-height: 480px) {
+    html {
+      scroll-padding-top: 0;
+    }
+    .fit-section,
+    .fit-section.is-hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding-top: calc(4.75rem + 1.25rem);
+      padding-bottom: 1.25rem;
+    }
+    .fit-section[data-reserve="footer"] {
+      min-height: calc(100svh - 4.5rem);
+    }
+  }
+
+  /* trilho (título) + conteúdo, alinhados pelo topo, em todas as seções */
+  .split {
+    display: grid;
+    gap: 2.5rem;
+    align-items: start;
+  }
+  @media (min-width: 1024px) {
+    .split {
+      grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr);
+      column-gap: clamp(2.5rem, 6vw, 5.5rem);
+    }
+  }
+
   .eyebrow {
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
-    font-size: 0.8125rem;
+    font-size: max(0.8125rem, 13px);
     font-weight: 400;
     letter-spacing: 0.22em;
     text-transform: uppercase;
@@ -87,8 +126,8 @@ body {
   .h2 {
     font-family: var(--font-serif);
     font-weight: 400;
-    font-size: clamp(2.1rem, 4.4vw, 3.5rem);
-    line-height: 1.08;
+    font-size: clamp(1.9rem, 3.1vw, 3rem);
+    line-height: 1.1;
     letter-spacing: -0.005em;
   }
   .h3 {
@@ -98,9 +137,27 @@ body {
     line-height: 1.2;
   }
   .lead {
-    font-size: clamp(1.15rem, 1.6vw, 1.3rem);
-    line-height: 1.7;
+    font-size: max(clamp(1.2rem, 1.5vw, 1.35rem), 19px);
+    line-height: 1.6;
     color: var(--color-ink-soft);
+  }
+  /* Textos corridos: nunca ficam menores que o piso em px, mesmo quando a tela encolhe o resto. */
+  .t-body {
+    font-size: max(1.125rem, 17.5px);
+    line-height: 1.6;
+  }
+  .t-sm {
+    font-size: max(1rem, 15.5px);
+    line-height: 1.55;
+  }
+  .t-label {
+    font-size: max(0.8125rem, 13px);
+  }
+  .t-lead2 {
+    font-size: max(1.25rem, 19px);
+  }
+  .t-art {
+    font-size: max(1.25rem, 19px);
   }
   .italic-serif {
     font-family: var(--font-serif);
@@ -117,7 +174,7 @@ body {
     border: 1px solid var(--color-navy);
     background: var(--color-navy);
     color: var(--color-paper);
-    font-size: 0.8125rem;
+    font-size: max(0.8125rem, 13px);
     font-weight: 400;
     letter-spacing: 0.16em;
     text-transform: uppercase;
