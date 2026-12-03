@@ -3,7 +3,7 @@
 // que faz a seção mais alta caber; assim tudo diminui junto e a harmonia se mantém.
 
 const DESKTOP = "(min-width: 1024px) and (min-height: 480px)";
-const MIN_SCALE = 0.55;
+const MIN_SCALE = 0.48;
 const MAX_SCALE = 1.2;
 
 function measure() {

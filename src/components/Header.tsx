@@ -3,7 +3,7 @@ import { clinic, nav, waLink } from "../data/clinic";
 
 function Mark() {
   return (
-    <svg viewBox="0 0 220 120" fill="none" className="w-10 h-auto text-ochre" aria-hidden="true">
+    <svg viewBox="0 0 220 120" fill="none" className="w-[44px] h-auto text-ochre" aria-hidden="true">
       <path
         d="M110 60 C140 20 200 20 200 60 C200 100 140 100 110 60 C80 20 20 20 20 60 C20 100 80 100 110 60 Z"
         stroke="currentColor"
@@ -40,23 +40,23 @@ export default function Header() {
           : "bg-transparent border-b border-transparent"
       }`}
     >
-      <div className="wrap flex h-[4.75rem] items-center justify-between gap-6">
+      <div className="wrap flex h-[76px] items-center justify-between gap-6">
         <a href="#topo" className="flex items-center gap-3 no-underline text-ink" aria-label="Início">
           <Mark />
           <span className="leading-tight whitespace-nowrap">
-            <span className="block font-serif text-[1.4rem] font-medium">{clinic.shortName}</span>
-            <span className="block text-[0.6875rem] uppercase tracking-[0.26em] text-ink-soft">
+            <span className="block font-serif text-[26px] font-medium">{clinic.shortName}</span>
+            <span className="block text-[12px] uppercase tracking-[0.26em] text-ink-soft">
               {clinic.role}
             </span>
           </span>
         </a>
 
-        <nav className="hidden xl:flex items-center gap-8" aria-label="Principal">
+        <nav className="hidden lg:flex items-center gap-x-[26px]" aria-label="Principal">
           {nav.map((n) => (
             <a
               key={n.href}
               href={n.href}
-              className="link-line t-label uppercase tracking-[0.16em] text-ink-soft hover:text-ink"
+              className="whitespace-nowrap no-underline transition-colors text-[13.5px] uppercase tracking-[0.14em] text-ink-soft hover:text-ink"
             >
               {n.label}
             </a>
@@ -64,14 +64,14 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <span className="hidden sm:inline-flex">
-            <a href={waLink()} className="btn !py-2.5 !px-5">
+          <span className="hidden sm:inline-flex lg:hidden xl:inline-flex">
+            <a href={waLink()} className="btn !px-[20px] !py-[10px] !text-[13px]">
               Marcar consulta
             </a>
           </span>
           <button
             type="button"
-            className="xl:hidden grid size-11 place-items-center rounded-full border border-line"
+            className="lg:hidden grid size-11 place-items-center rounded-full border border-line"
             aria-expanded={open}
             aria-label={open ? "Fechar menu" : "Abrir menu"}
             onClick={() => setOpen((v) => !v)}
@@ -93,7 +93,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="xl:hidden absolute inset-x-0 top-full h-[calc(100svh-4.75rem)] bg-paper px-6 pt-8 overflow-y-auto">
+        <div className="lg:hidden absolute inset-x-0 top-full h-[calc(100svh-76px)] bg-paper px-6 pt-8 overflow-y-auto">
           <nav className="flex flex-col" aria-label="Menu">
             {nav.map((n) => (
               <a
