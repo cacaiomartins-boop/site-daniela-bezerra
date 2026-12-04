@@ -27,7 +27,7 @@ export default function Intro() {
       <div className="flex flex-col items-center px-6 text-center text-ochre">
         <MoebiusIntro className="w-[min(62vw,22rem)]" />
         <p className="intro-name font-serif text-[clamp(1.9rem,5vw,2.8rem)] leading-none text-ink mt-6">
-          Daniela Bezerra
+          Dra. Daniela Bezerra
         </p>
         <p className="intro-sub mt-3 text-[0.75rem] uppercase tracking-[0.34em] text-ink-soft">
           Psicanálise

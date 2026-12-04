@@ -4,11 +4,11 @@ import {
   articles,
   books,
   clinic,
-  course,
   faq,
   interview,
   pillars,
   steps,
+  supervision,
   teaching,
   themes,
   timeline,
@@ -101,7 +101,7 @@ export function Psicanalise() {
         rail={
           <>
             <Head eyebrow="A psicanálise" title={<>Uma escuta para o que não cabe em explicações.</>} />
-            <div className="mt-8 hidden w-full max-w-[13rem] text-ochre/60 lg:block">
+            <div className="mt-8 hidden w-full max-w-[20rem] text-ochre lg:block">
               <Graph className="h-auto w-full" />
             </div>
           </>
@@ -110,7 +110,7 @@ export function Psicanalise() {
         <p className="reveal lead">
           Há sofrimentos que não se resolvem com bons conselhos nem com força de vontade: um sintoma que volta,
           uma angústia sem nome, um jeito de amar ou de se ferir que se repete. A psicanálise parte de outra
-          aposta: a de que o que se diz, e o que escapa ao dizer, tem algo a ensinar sobre o desejo de cada um.
+          aposta: a de que o que se diz, e o que escapa ao dizer, tem algo a ensinar sobre o desejo de cada um. E o que se revela no que se diz pode modificar definitivamente a posição subjetiva que traz sofrimento.
         </p>
         <blockquote className="reveal mt-6 border-l-2 border-ochre-soft pl-5" style={d(0.15)}>
           <p className="italic-serif text-[1.5rem] leading-snug text-ink">O desejo é o desejo do Outro.</p>
@@ -137,7 +137,7 @@ export function Themes() {
       <Split
         rail={
           <Head eyebrow="O que leva alguém à análise" title={<>Cada pessoa chega por um caminho próprio.</>}>
-            <p>Atendimento de adultos. Se o que traz você não está na lista, as entrevistas preliminares servem também para isso.</p>
+            <p>Atendimento de adultos. Se o que traz você não está na lista, não há problema nisso. Nas entrevistas preliminares delinearemos juntos qual é a questão.</p>
           </Head>
         }
       >
@@ -206,6 +206,10 @@ export function Trajectory() {
                 ))}
               </ul>
             </div>
+            <div className="reveal mt-6" style={d(0.3)}>
+              <p className="t-label uppercase tracking-[0.2em] text-ochre">{supervision.label}</p>
+              <p className="mt-3 border-l-2 border-ochre-soft pl-3 t-sm text-ink-soft">{supervision.text}</p>
+            </div>
           </>
         }
       >
@@ -261,18 +265,22 @@ export function Publications() {
             >
               <span className="italic-serif text-[1.15rem] text-ochre">{a.year}</span>
               <div>
-                <p className="font-serif t-art leading-snug">{a.title}</p>
+                <p className="font-serif t-art leading-snug">
+                  {a.url ? (
+                    <a href={a.url} target="_blank" rel="noopener noreferrer" className="link-line text-ink">
+                      {a.title}
+                    </a>
+                  ) : (
+                    a.title
+                  )}
+                </p>
                 <p className="mt-0.5 t-label text-ink-soft">{a.venue}</p>
               </div>
             </li>
           ))}
           <li className="border-t border-line" />
         </ul>
-        <div className="reveal mt-5 grid gap-x-8 gap-y-3 rounded-[1.25rem] bg-paper-2 px-6 py-5 sm:grid-cols-2" style={d(0.1)}>
-          <div>
-            <p className="t-label uppercase tracking-[0.2em] text-ochre">{course.label}</p>
-            <p className="mt-0.5 font-serif text-[1.15rem] leading-snug">{course.title}</p>
-          </div>
+        <div className="reveal mt-5 grid gap-x-8 gap-y-3 rounded-[1.25rem] bg-paper-2 px-6 py-5 sm:grid-cols-[1fr_auto] sm:items-end" style={d(0.1)}>
           <div>
             <p className="t-label uppercase tracking-[0.2em] text-ochre">{interview.label}</p>
             <p className="mt-0.5 font-serif text-[1.15rem] leading-snug">{interview.title}</p>
@@ -287,7 +295,7 @@ export function Publications() {
             href={clinic.curriculumUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="link-line justify-self-start t-label uppercase tracking-[0.16em] text-ink sm:col-span-2"
+            className="link-line justify-self-start t-label uppercase tracking-[0.16em] text-ink"
           >
             Currículo completo
           </a>

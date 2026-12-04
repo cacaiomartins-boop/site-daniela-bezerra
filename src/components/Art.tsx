@@ -46,47 +46,54 @@ export function MoebiusIntro({ className = "" }: { className?: string }) {
   );
 }
 
-/** Grafo do desejo, bem simplificado: quatro nós, dois arcos e o caminho de volta. */
+/** Grafo do desejo (Lacan): andar de cima mais aberto, andar de baixo mais estreito, linhas curvas. */
 export function Graph({ className = "" }: P) {
   const stroke = "currentColor";
-  const sw = 1;
-  const label = { fill: "currentColor", fontFamily: "var(--font-serif)", fontStyle: "italic" } as const;
+  const sw = 1.5;
+  const late = (s: number) => ({ ["--dd" as string]: `${s}s` });
+  const label = { fill: "var(--color-ink-soft)", fontFamily: "var(--font-serif)", fontStyle: "italic" } as const;
+  const word = { fill: "var(--color-ink-soft)", fontFamily: "var(--font-sans)", fontSize: 13.5, letterSpacing: "0.04em" } as const;
   return (
-    <svg viewBox="0 0 320 310" fill="none" className={`draw ${className}`} aria-hidden="true">
-      {/* nós */}
-      <circle cx={70} cy={72} r={20} pathLength={1} stroke={stroke} strokeWidth={sw} />
-      <circle cx={250} cy={72} r={20} pathLength={1} stroke={stroke} strokeWidth={sw} />
-      <circle cx={70} cy={180} r={20} pathLength={1} stroke={stroke} strokeWidth={sw} />
-      <circle cx={250} cy={180} r={20} pathLength={1} stroke={stroke} strokeWidth={sw} />
-      {/* arcos superiores */}
-      <path d="M250 52 C250 -12 70 -12 70 52" pathLength={1} stroke={stroke} strokeWidth={sw} style={{ ["--dd" as string]: "0.4s" }} />
-      <path d="M86 58 C98 14 222 14 234 58" pathLength={1} stroke={stroke} strokeWidth={sw} style={{ ["--dd" as string]: "0.7s" }} />
-      {/* verticais */}
-      <path d="M70 92 L70 160" pathLength={1} stroke={stroke} strokeWidth={sw} style={{ ["--dd" as string]: "0.9s" }} />
-      <path d="M250 92 L250 160" pathLength={1} stroke={stroke} strokeWidth={sw} style={{ ["--dd" as string]: "0.9s" }} />
-      <path d="M70 200 L70 272" pathLength={1} stroke={stroke} strokeWidth={sw} style={{ ["--dd" as string]: "1.1s" }} />
-      <path d="M250 200 L250 272" pathLength={1} stroke={stroke} strokeWidth={sw} style={{ ["--dd" as string]: "1.1s" }} />
-      {/* retorno inferior */}
-      <path d="M250 240 C250 222 232 218 212 218 L108 218 C88 218 70 222 70 240" pathLength={1} stroke={stroke} strokeWidth={sw} style={{ ["--dd" as string]: "1.4s" }} />
+    <svg viewBox="0 -26 340 372" fill="none" className={`draw ${className}`} aria-hidden="true">
+      {/* andar de cima (largo): dois nós e dois arcos */}
+      <circle cx={80} cy={72} r={25} pathLength={1} stroke={stroke} strokeWidth={sw} />
+      <circle cx={260} cy={72} r={25} pathLength={1} stroke={stroke} strokeWidth={sw} />
+      <path d="M260 47 C260 -34 80 -34 80 47" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(0.4)} />
+      <path d="M103 62 C112 6 228 6 237 62" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(0.7)} />
+      {/* linha do meio: do desejo ao fantasma */}
+      <path d="M262 138 L86 138" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(0.9)} />
+      {/* descida: as linhas se fecham em direção ao andar de baixo */}
+      <path d="M80 97 C80 150 124 148 124 180" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(1.0)} />
+      <path d="M260 97 C260 150 216 148 216 180" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(1.0)} />
+      {/* andar de baixo (estreito) */}
+      <circle cx={124} cy={204} r={23} pathLength={1} stroke={stroke} strokeWidth={sw} style={late(1.2)} />
+      <circle cx={216} cy={204} r={23} pathLength={1} stroke={stroke} strokeWidth={sw} style={late(1.2)} />
+      <path d="M124 227 L124 270" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(1.4)} />
+      <path d="M216 227 L216 270" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(1.4)} />
+      <path d="M216 270 C216 304 124 304 124 270" pathLength={1} stroke={stroke} strokeWidth={sw} style={late(1.6)} />
       {/* pontas de seta */}
       <g className="fade-late" stroke={stroke} strokeWidth={sw}>
-        <path d="M65 46 L70 54 L75 46" />
-        <path d="M229 52 L236 60 L240 51" />
-        <path d="M65 153 L70 161 L75 153" />
-        <path d="M245 153 L250 161 L255 153" />
-        <path d="M65 265 L70 273 L75 265" />
-        <path d="M164 213 L156 218 L164 223" />
+        <path d="M73 38 L80 48 L87 38" />
+        <path d="M229 54 L237 62 L239 51" />
+        <path d="M96 131 L86 138 L96 145" />
+        <path d="M118 171 L124 181 L130 171" />
+        <path d="M210 171 L216 181 L222 171" />
+        <path d="M118 262 L124 252 L130 262" />
       </g>
       {/* rótulos */}
       <g className="fade-late">
-        <text x={70} y={77} textAnchor="middle" fontSize={15} style={label}>S(A)</text>
-        <text x={250} y={76} textAnchor="middle" fontSize={12} style={label}>$◇D</text>
-        <text x={70} y={185} textAnchor="middle" fontSize={15} style={label}>s(A)</text>
-        <text x={250} y={185} textAnchor="middle" fontSize={17} style={label}>A</text>
-        <text x={70} y={297} textAnchor="middle" fontSize={15} style={label}>I(A)</text>
-        <text x={250} y={297} textAnchor="middle" fontSize={16} style={label}>$</text>
-        <text x={42} y={236} textAnchor="middle" fontSize={14} style={label}>m</text>
-        <text x={282} y={236} textAnchor="middle" fontSize={14} style={label}>i(a)</text>
+        <text x={80} y={78} textAnchor="middle" fontSize={17} style={label}>S(Ⱥ)</text>
+        <text x={260} y={77} textAnchor="middle" fontSize={14} style={label}>$◇D</text>
+        <text x={124} y={209} textAnchor="middle" fontSize={17} style={label}>s(A)</text>
+        <text x={216} y={210} textAnchor="middle" fontSize={19} style={label}>A</text>
+        <text x={150} y={130} textAnchor="middle" fontSize={15} style={label}>$◇a</text>
+        <text x={226} y={130} textAnchor="middle" fontSize={16} style={label}>d</text>
+        <text x={92} y={282} textAnchor="middle" fontSize={16} style={label}>m</text>
+        <text x={248} y={282} textAnchor="middle" fontSize={16} style={label}>i(a)</text>
+        <text x={30} y={112} textAnchor="middle" style={word}>Gozo</text>
+        <text x={308} y={112} textAnchor="middle" style={word}>Castração</text>
+        <text x={44} y={236} textAnchor="middle" style={word}>Significante</text>
+        <text x={292} y={236} textAnchor="middle" style={word}>Voz</text>
       </g>
     </svg>
   );

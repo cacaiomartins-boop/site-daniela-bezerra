@@ -2,13 +2,13 @@
 // Para trocar telefone, endereço ou textos, edite só este arquivo.
 
 export const clinic = {
-  name: "Daniela Santos Bezerra",
-  shortName: "Daniela Bezerra",
+  name: "Dra. Daniela Santos Bezerra",
+  shortName: "Dra. Daniela Bezerra",
   role: "Psicanalista",
   // Número com DDI e DDD, só dígitos. Ex.: "5521999999999". PENDENTE: confirmar com a Daniela.
   whatsapp: "",
   whatsappMessage:
-    "Olá, Daniela! Vim pelo seu site e gostaria de marcar uma primeira consulta.",
+    "Olá, Dra. Daniela! Vim pelo seu site e gostaria de marcar uma primeira consulta.",
   crp: "CRP 05/74758", // fonte: página de docentes da Casa Plural. Confirmar com ela.
   instagramHandle: "@psicanalistadanielabezerra",
   instagram: "https://www.instagram.com/psicanalistadanielabezerra/",
@@ -140,6 +140,11 @@ export const teaching = [
   "Universidade de Vassouras: Psicanálise, teoria e práxis",
 ];
 
+export const supervision = {
+  label: "Supervisão clínica",
+  text: "Individual e coletiva. A coletiva é quinzenal, às quintas-feiras, das 19h às 20h (horário de Brasília).",
+};
+
 export const books = [
   {
     title: "Sem a droga, a compulsão",
@@ -166,9 +171,10 @@ export const articles = [
     venue: "Revista Latinoamericana de Psicopatologia Fundamental",
   },
   {
-    year: "2019",
-    title: "O psicanalista na rede de atenção psicossocial de Mato Grosso",
-    venue: "Estudos Contemporâneos da Subjetividade (coautoria)",
+    year: "2009",
+    title: "A articulação moebiana entre a clínica e a política nos serviços de atenção psicossocial",
+    venue: "Psicologia Hospitalar",
+    url: "https://pepsic.bvsalud.org/scielo.php?script=sci_arttext&pid=S1677-74092009000200005",
   },
   {
     year: "2009",
@@ -177,11 +183,6 @@ export const articles = [
     venue: "Revista Latinoamericana de Psicopatologia Fundamental (coautoria)",
   },
 ];
-
-export const course = {
-  label: "Curso livre",
-  title: "Clínica das Compulsões: escuta e intervenção psicanalítica",
-};
 
 export const interview = {
   label: "Entrevista",
@@ -197,18 +198,18 @@ export const steps = [
   },
   {
     title: "Entrevistas preliminares",
-    text: "Os primeiros encontros servem para você falar do que o traz e para verificarmos juntos se a análise é o caminho.",
+    text: "Nos primeiros encontros iremos delinear as principais questões que te fazem querer saber de que modo uma análise pode te ajudar. Você tem a palavra da maneira mais livre possível.",
   },
   {
     title: "O trabalho",
-    text: "Seguimos no ritmo de cada um: frequência e duração são combinadas ao longo do percurso.",
+    text: "A análise visa uma construção de saber a partir de pontos importantes para cada sujeito, que, a cada sessão, poderá se surpreender com ideias e sentimentos inusitados, trazendo à tona conteúdos inconscientes. Se “o coração tem razões que a razão desconhece”, como disse o filósofo Pascal, empreenderemos juntos um saber sobre essas razões.",
   },
 ];
 
 export const faq = [
   {
     q: "Como é a primeira consulta?",
-    a: "Você conta o que o traz, no seu tempo, e eu escuto. Ao final, vemos juntos se faz sentido começar uma análise e como seria o trabalho. Esses primeiros encontros são as entrevistas preliminares.",
+    a: "Você conta o que o traz, no seu tempo, e eu escuto. Vemos juntos se faz sentido começar uma análise e como seria o trabalho. Esses primeiros encontros são as entrevistas preliminares.",
   },
   {
     q: "Quanto tempo dura uma análise e com que frequência são as sessões?",
@@ -216,11 +217,11 @@ export const faq = [
   },
   {
     q: "Qual a diferença entre psicanálise e outras terapias?",
-    a: "A psicanálise não parte de um protocolo nem de um objetivo fixado de fora, como eliminar um sintoma. Trabalha com a fala livre e com a singularidade de cada pessoa. Muitas vezes, aquilo que fazia sofrer se transforma como efeito do próprio trabalho.",
+    a: "A psicanálise não parte de um protocolo nem de um objetivo fixado de fora, como eliminar um sintoma. Trabalha com a fala livre e com a singularidade, visando lidar com a causa ou com a estrutura das questões e não somente com sintomas previamente diagnosticados.",
   },
   {
     q: "Você atende convênios? E os valores?",
-    a: "O atendimento é particular, sem convênios. Os valores e as condições são combinados diretamente na primeira consulta.",
+    a: "O atendimento é particular, sem convênios. Os valores são combinados diretamente comigo no primeiro encontro.",
   },
   {
     q: "O atendimento é presencial ou online?",
@@ -228,6 +229,6 @@ export const faq = [
   },
   {
     q: "E se eu estiver em crise?",
-    a: "O consultório não é um serviço de urgência, mas você pode tentar contato comigo: vou pensar com você o melhor modo de acolher o que está acontecendo. Se for alguém que está com você, essa pessoa também pode me escrever pelo WhatsApp, e eu oriento a condução desse momento difícil. Em risco imediato, procure o pronto-atendimento mais próximo ou ligue para o SAMU (192); o CVV (188) atende 24 horas.",
+    a: "O consultório não é um serviço de urgência, mas você ou alguém próximo pode tentar contato comigo: pensaremos juntos o melhor modo de acolher o que está acontecendo e poderei buscar a melhor condução desse momento difícil. Há uma rede de contatos em saúde mental que podemos acionar. Em risco imediato, procure o pronto-atendimento mais próximo ou ligue para o SAMU (192).",
   },
 ];
