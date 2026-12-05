@@ -4,3 +4,4 @@ dist
 _referencias
 *.log
 *.tsbuildinfo
+dist-ssr

@@ -41,7 +41,7 @@ export default function Header() {
       }`}
     >
       <div className="wrap flex h-[76px] items-center justify-between gap-6">
-        <a href="#topo" className="flex items-center gap-3 no-underline text-ink" aria-label="Início">
+        <a href="#topo" className="flex items-center gap-3 no-underline text-ink">
           <Mark />
           <span className="leading-tight whitespace-nowrap">
             <span className="block font-serif text-[26px] font-medium">{clinic.shortName}</span>

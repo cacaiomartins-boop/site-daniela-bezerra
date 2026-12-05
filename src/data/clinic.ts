@@ -5,8 +5,8 @@ export const clinic = {
   name: "Dra. Daniela Santos Bezerra",
   shortName: "Dra. Daniela Bezerra",
   role: "Psicanalista",
-  // Número com DDI e DDD, só dígitos. Ex.: "5521999999999". PENDENTE: confirmar com a Daniela.
-  whatsapp: "",
+  // Número com DDI e DDD, só dígitos. Informado pelo Caio em 05/12/2026: +55 21 99946-5218.
+  whatsapp: "5521999465218",
   whatsappMessage:
     "Olá, Dra. Daniela! Vim pelo seu site e gostaria de marcar uma primeira consulta.",
   crp: "CRP 05/74758", // fonte: página de docentes da Casa Plural. Confirmar com ela.
@@ -22,7 +22,7 @@ export const clinic = {
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Rua+Ator+Paulo+Gustavo+383+Icara%C3%AD+Niter%C3%B3i",
   curriculumUrl: "https://www.escavador.com/sobre/1662945/daniela-santos-bezerra",
-  siteUrl: "", // preencher quando o domínio existir
+  siteUrl: "https://www.psicanalistadanielabezerra.com.br",
 };
 
 export function waLink(extra?: string) {

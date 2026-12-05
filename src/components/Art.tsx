@@ -1,5 +1,5 @@
 // Desenhos minimalistas feitos por código (traço fino).
-// Inspirados em elementos da psicanálise lacaniana: a banda de Moebius, o grafo do desejo e a escada em espiral.
+// Inspirados em elementos da psicanálise lacaniana: a banda de Moebius e o grafo do desejo.
 
 type P = { className?: string; hero?: boolean };
 
@@ -95,32 +95,6 @@ export function Graph({ className = "" }: P) {
         <text x={44} y={236} textAnchor="middle" style={word}>Significante</text>
         <text x={292} y={236} textAnchor="middle" style={word}>Voz</text>
       </g>
-    </svg>
-  );
-}
-
-/** Escada em espiral, em perspectiva simples. */
-export function Stair({ className = "" }: P) {
-  const steps = Array.from({ length: 10 }, (_, i) => i);
-  return (
-    <svg viewBox="0 0 120 270" fill="none" className={`draw ${className}`} aria-hidden="true">
-      <path d="M22 10 L22 258" pathLength={1} stroke="currentColor" strokeWidth={0.8} />
-      <path d="M98 22 L98 258" pathLength={1} stroke="currentColor" strokeWidth={0.8} style={{ ["--dd" as string]: "0.2s" }} />
-      <path d="M60 4 L60 262" pathLength={1} stroke="currentColor" strokeWidth={0.6} opacity={0.5} style={{ ["--dd" as string]: "0.4s" }} />
-      {steps.map((i) => {
-        const y = 30 + i * 23;
-        const w = 38 + (i % 2 === 0 ? 0 : 4);
-        return (
-          <path
-            key={i}
-            d={`M${60 - w} ${y} A${w} 11 0 0 0 ${60 + w} ${y}`}
-            pathLength={1}
-            stroke="currentColor"
-            strokeWidth={0.9}
-            style={{ ["--dd" as string]: `${0.3 + i * 0.12}s` }}
-          />
-        );
-      })}
     </svg>
   );
 }
