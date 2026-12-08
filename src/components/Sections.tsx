@@ -260,7 +260,7 @@ export function Publications() {
           {articles.map((a, i) => (
             <li
               key={a.title}
-              className="reveal grid gap-4 border-t border-line py-4 sm:grid-cols-[3.5rem_1fr]"
+              className="reveal grid gap-4 border-t border-line py-4 sm:grid-cols-[3.5rem_1fr] lg:py-2"
               style={d(0.04 * i)}
             >
               <span className="italic-serif text-[1.15rem] text-ochre">{a.year}</span>

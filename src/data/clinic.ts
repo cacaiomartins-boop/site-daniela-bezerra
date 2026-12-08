@@ -160,6 +160,13 @@ export const books = [
 
 export const articles = [
   {
+    year: "2025",
+    title:
+      "Sofrimento psíquico ou transtorno mental? Impasses clínico-políticos entre demanda e acolhimento",
+    venue: "Analytica: Revista de Psicanálise (coautoria)",
+    // sem link: o DOI (10.69751/arp.v14i28.5655) leva a um certificado inválido no site da revista (08/12/2026)
+  },
+  {
     year: "2024",
     title:
       "Contemporary Slave Labor and Subjectivity: Psychosocial Perspectives on the Enslaved’s Narratives",
