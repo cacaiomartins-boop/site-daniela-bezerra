@@ -17,7 +17,7 @@ export const clinic = {
     district: "Icaraí",
     city: "Niterói",
     state: "RJ",
-    cep: "24230-064",
+    cep: "24230-054",
   },
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Rua+Ator+Paulo+Gustavo+383+Icara%C3%AD+Niter%C3%B3i",
