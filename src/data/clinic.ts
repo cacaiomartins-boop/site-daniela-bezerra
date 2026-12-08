@@ -106,8 +106,8 @@ export const about = {
 
 export const timeline = [
   {
-    year: "1997 – 98",
-    text: "Graduação em Psicologia (UNESP) e especialização em Psicologia Hospitalar no Hospital das Clínicas da USP.",
+    year: "1992 – 97",
+    text: "Graduação em Psicologia na UNESP (1992 a 1996) e, em 1997, aprimoramento em Psicologia Hospitalar no Hospital das Clínicas da USP.",
   },
   {
     year: "2001",
